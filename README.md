@@ -1,2 +1,6 @@
 # Outfit-Loop
 ICA Project, Team 9
+
+   In our first deliverable, we established the project's concept, purpose, and direction. We identified the problem the app aims to solve, defined its target users, and developed a proposed solution. We also identified the main features, including browsing and searching for clothes, creating wishlists, listing clothing items, submitting rental and swap requests, and viewing user profiles and reviews. Also, we translated these features into user stories with corresponding acceptance criteria to define the expected functionality from the user's perspective. Finally, we prepared sketches to illustrate the proposed interface and user interactions. 
+
+   Our app, Outfit Loop is a clothing rental and swapping application designed for primarily us university students and generally young adults who want to access outfits without spending too much money on new clothes. It solves the problem of people purchasing outfits for specific occasions, like a wedding, birthday, and graduation, only to wear them once or twice. This platform allows users to browse and rent clothes from others, swap outfits, and list their own underused clothing to earn extra money. Its purpose is to make fashion more affordable and accessible while encouraging clothing reuse, reducing unnecessary spending, and minimizing clothing waste.
