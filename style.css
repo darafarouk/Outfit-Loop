@@ -1,1 +1,195 @@
+.rental-request-screen {
+    background: #fff5ff; border: 2px solid var(--pink2); padding: 14px 18px 18px;
+}
 
+.rental-request-screen h2 {
+    color: #171017; font-size: 20px; margin: 0 0 10px;
+}
+
+.rental-product-card {
+    width: 198px; min-height: 279px; margin: 0 auto 12px; padding: 12px;
+    border-radius: 10px; background: var(--pink2); display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+}
+
+.rental-product-card img {
+    width: 145px; height: 195px; object-fit: contain;
+}
+
+.rental-product-card strong {
+    font-size: 20px; font-weight: normal;
+}
+
+.rental-product-card span {
+    font-size: 18px;
+}
+
+.rental-request-screen form h3 {
+    font-size: 20px; margin: 8px 0 3px;
+}
+
+.rental-request-screen form label {
+    display: flex; flex-direction: column; gap: 3px; margin: 5px 0;
+    font-size: 18px;
+}
+
+.rental-request-screen input[type="date"] {
+    width: 190px; padding: 8px; border: 0; border-radius: 9px;
+    background: var(--pink2); color: #8b5f7d; font-family: inherit; font-size: 16px;
+}
+
+.rental-totals {
+    display: grid; grid-template-columns: 1fr auto; gap: 5px 12px; margin: 12px 0;
+    font-size: 18px;
+}
+
+.rental-totals strong {
+    color: #a481ac; font-weight: normal; text-align: right;
+}
+
+.submit-rental {
+    display: block; margin: 12px auto 0; padding: 8px 12px; border-radius: 10px;
+    color: #171017; font-size: 19px; box-shadow: 0 2px 8px #a2397855;
+}
+
+.date-input-wrap {
+    gap: 9px; position: relative; display: flex; align-items: center;
+    width: 100%; max-width: 280px;
+}
+
+.rental-request-screen input.date-display-input,
+.rental-request-screen .date-input-wrap input {
+    width: 100%; padding: 9px 43px 9px 11px; border: 0; border-radius: 9px;
+    background: var(--pink2); color: #713b65; font-family: inherit; font-size: 16px;
+    text-align: left;
+}
+
+.date-input-wrap input::placeholder {
+    color: #8b5f7d; opacity: .85;
+}
+
+.date-icon {
+    width: 32px; height: 32px; border-radius: 8px; background: var(--pink);
+    position: absolute; right: 11px; top: 50%; transform: translateY(-50%);
+    pointer-events: none; display: inline-flex; align-items: center; justify-content: center;
+    color: #8b5f7d; font-size: 21px; line-height: 1;
+}
+
+.rental-request-screen .date-input-wrap {
+    max-width: 280px;
+}
+
+.rental-request-screen .date-input-wrap input[type="date"] {
+    width: 100%; min-height: 42px; padding: 8px 10px; border: 0;
+    border-radius: 9px; background: var(--pink2); color: #713b65; font-family: inherit;
+    font-size: 16px;
+}
+@font-face  {
+    font-family: "Homemade Apple"; src: url("https://cdn.jsdelivr.net/fontsource/fonts/homemade-apple@latest/latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    --pink: #ffe6ff; --pink2: #f0cbf3; --pink3: #f7d5fa; --deep: #ac6092;
+    --ink: #171017;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0; background: #fff7fb; color: var(--ink); font-family: "Times New Roman", serif;
+    font-size: 16px;
+}
+
+.app-shell {
+    width: min(100%, 402px); min-height: 100vh; margin: auto; background: #fff7fb;
+    position: relative; padding-bottom: 100px;
+}
+
+.brand {
+    display: flex; align-items: center; gap: 8px; text-decoration: none;
+}
+
+.brand img {
+    width: 72px; height: 72px; object-fit: contain;
+}
+
+.brand span {
+    font-family: "Homemade Apple", cursive; font-size: 25px; font-weight: normal; color: #a23978;
+    white-space: nowrap;
+}
+
+h1, h2, h3 {
+    font-family: "Times New Roman", serif; font-weight: normal;
+}
+
+h2 {
+    color: #a94b8a; font-size: 25px;
+}
+
+a {
+    text-decoration: none; color: inherit;
+}
+
+.brand-header {
+    display: none;
+}
+
+.bottom-nav .search-icon circle {
+    fill: none;
+}
+
+.bottom-nav a.active .search-icon circle {
+    fill: currentColor;
+}
+
+.bottom-nav .search-icon path {
+    fill: none;
+}
+
+.bottom-nav .profile-icon circle {
+    fill: none;
+}
+
+.toast {
+    position: fixed; bottom: 95px; left: 50%; transform: translateX(-50%);
+    background: #713b65; color: white; opacity: 0; z-index: 200;
+    border-radius: 18px; padding: 12px 20px; max-width: calc(100vw - 36px); width: max-content;
+    text-align: center; box-shadow: 0 5px 18px rgba(54, 25, 48, .18); transition: opacity .2s ease, bottom .2s ease;
+}
+
+.toast.show {
+    opacity: 1; bottom: 102px;
+}
+
+.bottom-nav a.active {
+    border-radius: 10px; margin: 8px 5px; font-weight: bold; color: #A23978;
+    background: transparent; opacity: 1;
+}
+
+.bottom-nav a.active .nav-icon {
+    stroke-width: 2; transform: translateY(-1px); fill: #A23978; stroke: #A23978;
+}
+
+.bottom-nav a.active .search-icon path {
+    fill: none; stroke: #A23978;
+}
+
+.bottom-nav {
+    position: fixed; bottom: 0; left: 50%; transform: translateX(-50%);
+    width: min(100%, 402px); background: var(--pink); border-top: 2px solid var(--pink2); display: grid;
+    grid-template-columns: repeat(4, 1fr); z-index: 100; height: 90px;
+}
+
+.bottom-nav .nav-icon {
+    overflow: visible; fill: none; stroke: currentColor; stroke-width: 1.8;
+    stroke-linecap: round; stroke-linejoin: round; transition: fill .15s ease, stroke-width .15s ease, transform .15s ease; width: 38px;
+    height: 38px;
+}
+
+.bottom-nav a {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    color: #6d4660; text-decoration: none; gap: 1px; font-size: 13px;
+}

@@ -1,1 +1,36 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Outfit Loop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+    <header class="brand-header">
+        <a href="#home" class="brand">
+            <img src="assets/logo.png" alt="Outfit Loop">
+            <span>Outfit Loop</span>
+        </a>
+    </header>
+    <main id="app"></main>
+    <nav class="bottom-nav">
+        <a href="#home" data-nav="home" aria-label="Home">
+            <svg class="nav-icon home-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.8 12 3l9 7.8v9.1a1.1 1.1 0 0 1-1.1 1.1h-5.2v-6.2H9.3V21H4.1A1.1 1.1 0 0 1 3 19.9z"/></svg><span>Home</span>
+        </a>
+        <a href="#browse" data-nav="browse" aria-label="Browse">
+            <svg class="nav-icon search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><span>Browse</span>
+        </a>
+        <a href="#wishlist" data-nav="wishlist" aria-label="Wishlist">
+            <svg class="nav-icon heart-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 8.8c0 5.1-8.8 11-8.8 11s-8.8-5.9-8.8-11A4.8 4.8 0 0 1 12 6.2a4.8 4.8 0 0 1 8.8 2.6Z"/></svg><span>Wishlist</span>
+        </a>
+        <a href="#profile" data-nav="profile" aria-label="Profile">
+            <svg class="nav-icon profile-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="4"/><path d="M4 21c.5-4.2 3.6-6.5 8-6.5s7.5 2.3 8 6.5Z"/></svg><span>Profile</span>
+        </a>
+    </nav>
+    <div id="toast" class="toast"></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
