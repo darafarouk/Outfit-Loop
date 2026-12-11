@@ -1,1 +1,182 @@
+.add-listing-screen {
+    min-height: 650px; padding: 14px 16px 30px; background: white;
+}
 
+.add-listing-screen h1 {
+    color: #a481ac; text-align: center; font-size: 24px; font-weight: normal;
+    margin: 0 0 14px;
+}
+
+.listing-form {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 60px 20px; padding-top: 0;
+}
+
+.listing-form input,
+.listing-form select {
+    width: 100%; min-width: 0; height: 60px; padding: 8px 12px;
+    border: 0; border-radius: 10px; background: var(--pink); color: #8b5f7d;
+    font-family: inherit; font-size: 18px;
+}
+
+.listing-form input::placeholder {
+    color: #b59ab2; text-align: center;
+}
+
+.listing-form select {
+    text-align: center;
+}
+
+.listing-form input[name="price"] {
+    grid-column: 1 / -1; margin: 0 10px; width: calc(100% - 20px);
+}
+
+.listing-submit {
+    grid-column: 1 / -1; width: 88%; height: 72px; margin: 34px auto 0;
+    border-radius: 16px; font-size: 30px; color: #171017;
+}
+
+.my-listings-screen > h1 {
+    text-align: center; font-size: 30px; font-weight: normal; margin: 0 0 14px;
+}
+
+.my-listing-info p {
+    font-size: 24px; margin: 0 0 18px;
+}
+
+.modal-backdrop {
+    position: fixed; inset: 0; z-index: 200; background: #00000055;
+    display: grid; place-items: center; padding: 20px;
+}
+
+.modal-card {
+    width: 100%; max-width: 350px; padding: 24px 14px 14px; border-radius: 10px;
+    background: var(--pink); text-align: center;
+}
+
+.modal-card h2 {
+    color: #171017; font-size: 24px; margin: 0 0 26px;
+}
+
+.modal-card div {
+    display: flex; gap: 12px;
+}
+
+.modal-card button {
+    flex: 1; min-height: 50px; border: 1px solid #171017; border-radius: 10px;
+    font-family: inherit; font-size: 20px;
+}
+
+.modal-card .confirm-remove {
+    border: 0; background: #ff383c;
+}
+
+.my-listings-screen {
+    min-height: 650px; padding: 24px 19px 36px;
+}
+
+.my-listings-heading {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    margin-bottom: 18px;
+}
+
+.my-listings-heading h1 {
+    margin: 2px 0 0; text-align: left; color: #302630; font-size: 27px;
+    font-weight: 700;
+}
+
+.my-listings-heading .eyebrow, .listing-label {
+    color: #9b718e; font: 700 9px/1.2 Arial, sans-serif; letter-spacing: 1.1px;
+}
+
+.my-listings-heading .add-another-listing {
+    margin: 0; padding: 10px 13px; border-radius: 11px; font-size: 12px;
+    white-space: nowrap;
+}
+
+.my-listing-card {
+    display: flex; min-height: 205px; padding: 13px; gap: 14px;
+    border: 1px solid #f0e2ed; border-radius: 17px; background: #fff; box-shadow: 0 3px 12px rgba(63, 30, 53, .055);
+}
+
+.my-listing-image {
+    display: flex; align-items: center; justify-content: center; width: 126px;
+    min-width: 126px; height: 174px; border-radius: 12px; overflow: hidden;
+    background: #fbf4fa;
+}
+
+.my-listing-image img {
+    width: 100%; height: 100%; object-fit: contain;
+}
+
+.my-listing-info {
+    min-width: 0; display: flex; flex-direction: column; align-items: flex-start;
+    justify-content: center;
+}
+
+.my-listing-info h2 {
+    margin: 8px 0 9px; color: #302630; font-size: 19px; font-weight: 700;
+    line-height: 1.25;
+}
+
+.my-listing-info .listing-price {
+    margin: 0 0 16px; color: #302630; font: 700 18px/1.2 Arial, sans-serif;
+}
+
+.my-listing-info .listing-price span {
+    color: #847584; font-size: 10px; font-weight: 500;
+}
+
+.listing-actions {
+    display: flex; flex-wrap: wrap; gap: 7px;
+}
+
+.listing-actions button {
+    font-family: inherit; font-size: 19px; padding: 8px 11px; border: 1px solid #a23978;
+    border-radius: 9px; background: #a23978; color: #fff; font: 700 11px Arial, sans-serif;
+}
+
+.listing-actions .remove-listing {
+    background: #fff; border-color: #edd0d8; color: #a43e58;
+}
+
+.my-listings-empty {
+    margin-top: 26px; padding: 35px 22px; border: 1px dashed #dfc4d8; border-radius: 16px;
+    text-align: center; background: #fff;
+}
+
+.my-listings-empty > span {
+    color: #a23978; font-size: 42px;
+}
+
+.my-listings-empty h2 {
+    margin: 8px 0; color: #302630; font-size: 20px;
+}
+
+.my-listings-empty p {
+    color: #756675; font-size: 13px; line-height: 1.5;
+}
+
+.my-listings-empty .btn {
+    display: inline-block; margin-top: 8px; padding: 11px 16px; border-radius: 10px;
+}
+
+@media (max-width: 360px) {
+.tracking-card {
+    grid-template-columns: 68px minmax(0, 1fr) auto;
+}
+.request-thumb {
+    width: 68px; height: 76px;
+}
+.incoming-card {
+    grid-template-columns: 68px minmax(0, 1fr) 82px;
+}
+.incoming-thumb {
+    width: 68px; height: 76px;
+}
+.my-listing-image {
+    width: 108px; min-width: 108px;
+}
+.my-listing-info h2 {
+    font-size: 16px;
+}
+}
