@@ -1,5 +1,5 @@
 
- // ===== renderItemDetails =====
+// ===== renderItemDetails =====
 function renderItemDetails(id) {
     const product = getProduct(id);
 
@@ -23,9 +23,7 @@ function renderItemDetails(id) {
                     <h2>${product.name}</h2>
                     <span>${product.price}EGP/day</span>
                 </div>
-
                 <p>${product.desc}</p>
-
                 <div class="detail-specs">
                     <span>Size: ${product.size}</span>
                     <span>Category: ${product.category}</span>
@@ -178,6 +176,11 @@ function saveProfile(event) {
     event.preventDefault();
 
     const form = event.currentTarget;
+
+    if (!savedAccount) {
+        showToast("Please create an account first!");
+        return;
+    }
 
     profileData = {
         name: form.elements.namedItem("name").value.trim(),
