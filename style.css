@@ -193,3 +193,120 @@ a {
     display: flex; flex-direction: column; align-items: center; justify-content: center;
     color: #6d4660; text-decoration: none; gap: 1px; font-size: 13px;
 }
+
+.sorting-screen {
+    background: white;
+    min-height: 700px;
+}
+
+.filter-group {
+    padding: 15px 12px 22px;
+}
+
+.filter-group h2,
+.price-filter label {
+    color: #8b5f7d;
+    font-size: 23px;
+    font-weight: normal;
+    margin: 0 0 17px;
+}
+
+.filter-options {
+    display: flex;
+    justify-content: space-around;
+    gap: 8px;
+}
+
+.filter-option {
+    min-width: 49px;
+    height: 48px;
+    padding: 0 12px;
+    border: 1px solid #171017;
+    border-radius: 8px;
+    background: white;
+    color: #8b5f7d;
+    font-family: inherit;
+    font-size: 18px;
+}
+
+.filter-option.selected {
+    background: var(--pink);
+    color: #76536e;
+}
+
+.size-filter {
+    padding-top: 10px;
+    padding-bottom: 28px;
+}
+
+.size-options .filter-option {
+    min-width: 49px;
+    padding: 0 8px;
+    font-size: 16px;
+}
+
+.price-filter {
+    background: var(--pink);
+    padding: 30px 7px 24px;
+}
+
+.price-filter label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 19px;
+}
+
+.price-filter select {
+    display: block;
+    width: 90%;
+    height: 48px;
+    margin: 0 auto 36px;
+    border: 1px solid #171017;
+    border-radius: 8px;
+    background: white;
+    color: #8b5f7d;
+    text-align: center;
+    font-family: inherit;
+    font-size: 18px;
+}
+
+.filter-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.filter-actions .btn,
+.clear-filter {
+    flex: 1;
+    min-height: 44px;
+    border: 1px solid #171017;
+    border-radius: 8px;
+    background: white;
+    color: #8b5f7d;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.filter-actions .btn {
+    background: white;
+}
+
+.sorting-empty-icon {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    background: white;
+    margin: 24px auto 18px;
+    display: grid;
+    place-items: center;
+    color: #171017;
+    font-size: 65px;
+}
+
+.sorting-empty-text {
+    text-align: center;
+    color: #8b5f7d;
+    font-size: 25px;
+    margin: 0;
+}
