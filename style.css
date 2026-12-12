@@ -1,1 +1,47 @@
+.heart {
+    position: absolute; right: 8px; top: 5px; z-index: 2;
+    border: none; background: transparent; color: #ce83b6; font-size: 28px;
+    cursor: pointer;
+}
+
+.heart.saved {
+    color: #a23978;
+}
+
+.browse-card-meta .heart {
+    position: static; flex: 0 0 auto; padding: 0; font-size: 34px;
+    line-height: 1; color: #a23978;
+}
+
+.wishlist-screen {
+    background: #fff5ff; min-height: 650px; padding-top: 130px;
+}
+
+.wishlist-panel {
+    background: var(--pink); border-top: 2px solid var(--pink2); border-bottom: 2px solid var(--pink2); padding: 16px 12px 24px;
+    min-height: 360px;
+}
+
+.wishlist-panel h1 {
+    font-size: 32px; font-weight: normal; margin: 0 0 8px;
+}
+
+.wishlist-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px;
+}
+
+.wishlist-grid .product-card {
+    height: 280px;
+}
+
+.wishlist-grid .product-card img {
+    height: 195px;
+}
+
+.bottom-nav a.active .heart-icon path,
+.bottom-nav a.active .home-icon path {
+    fill: currentColor;
+}
+
+
 
