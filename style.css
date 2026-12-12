@@ -1,117 +1,95 @@
+// ===== Filters State =====
+let filters = {
+    category: "All",
+    size: "All",
+    sort: "low-high"
+};
 
-.sorting-screen {
-    background: white;
-    min-height: 700px;
+let filtersApplied = false;
+
+// ===== renderSorting =====
+function renderSorting() {
+    app.innerHTML = `
+        ${standardHeader("Filters & Sorting", "browse")}
+
+        <section class="sorting-screen">
+            <div class="filter-group">
+                <h2>Category:</h2>
+                <div class="filter-options category-options">
+                    ${["All", "Dresses", "Jackets", "Coats", "Tops"].map(value => `
+                        <button
+                            class="filter-option ${filters.category === value ? "selected" : ""}"
+                            onclick="setFilter('category', '${value}')">
+                            ${value}
+                        </button>
+                    `).join("")}
+                </div>
+            </div>
+
+            <div class="filter-group size-filter">
+                <h2>Size:</h2>
+                <div class="filter-options size-options">
+                    ${["XS", "S", "M", "XL", "XXL", "All"].map(value => `
+                        <button
+                            class="filter-option ${filters.size === value ? "selected" : ""}"
+                            onclick="setFilter('size', '${value}')">
+                            ${value}
+                        </button>
+                    `).join("")}
+                </div>
+            </div>
+
+            <div class="price-filter">
+                <label for="price-sort">Sort by price:</label>
+
+                <select id="price-sort"
+                    onchange="setFilter('sort', this.value)">
+                    <option value="low-high" ${filters.sort === "low-high" ? "selected" : ""}>
+                        Lowest to highest
+                    </option>
+                    <option value="high-low" ${filters.sort === "high-low" ? "selected" : ""}>
+                        Highest to lowest
+                    </option>
+                </select>
+
+                <div class="filter-actions">
+                    <button class="btn" onclick="applyFilters()">
+                        Apply filters
+                    </button>
+
+                    <button class="clear-filter" onclick="clearFilters()">
+                        Clear filters
+                    </button>
+                </div>
+            </div>
+
+            <div class="sorting-empty-icon">!</div>
+            <p class="sorting-empty-text">No items found</p>
+        </section>
+    `;
 }
 
-.filter-group {
-    padding: 15px 12px 22px;
+// ===== setFilter =====
+function setFilter(key, value) {
+    filters[key] = value;
+    renderSorting();
 }
 
-.filter-group h2,
-.price-filter label {
-    color: #8b5f7d;
-    font-size: 23px;
-    font-weight: normal;
-    margin: 0 0 17px;
+// ===== applyFilters =====
+function applyFilters() {
+    filtersApplied = true;
+    browseCategory = "All";
+    location.hash = "browse";
 }
 
-.filter-options {
-    display: flex;
-    justify-content: space-around;
-    gap: 8px;
-}
+// ===== clearFilters =====
+function clearFilters() {
+    filters = {
+        category: "All",
+        size: "All",
+        sort: "low-high"
+    };
 
-.filter-option {
-    min-width: 49px;
-    height: 48px;
-    padding: 0 12px;
-    border: 1px solid #171017;
-    border-radius: 8px;
-    background: white;
-    color: #8b5f7d;
-    font-family: inherit;
-    font-size: 18px;
-}
-
-.filter-option.selected {
-    background: var(--pink);
-    color: #76536e;
-}
-
-.size-filter {
-    padding-top: 10px;
-    padding-bottom: 28px;
-}
-
-.size-options .filter-option {
-    min-width: 49px;
-    padding: 0 8px;
-    font-size: 16px;
-}
-
-.price-filter {
-    background: var(--pink);
-    padding: 30px 7px 24px;
-}
-
-.price-filter label {
-    display: block;
-    margin-bottom: 8px;
-    font-size: 19px;
-}
-
-.price-filter select {
-    display: block;
-    width: 90%;
-    height: 48px;
-    margin: 0 auto 36px;
-    border: 1px solid #171017;
-    border-radius: 8px;
-    background: white;
-    color: #8b5f7d;
-    text-align: center;
-    font-family: inherit;
-    font-size: 18px;
-}
-
-.filter-actions {
-    display: flex;
-    justify-content: space-between;
-    gap: 20px;
-}
-
-.filter-actions .btn,
-.clear-filter {
-    flex: 1;
-    min-height: 44px;
-    border: 1px solid #171017;
-    border-radius: 8px;
-    background: white;
-    color: #8b5f7d;
-    font-family: inherit;
-    font-size: 15px;
-}
-
-.filter-actions .btn {
-    background: white;
-}
-
-.sorting-empty-icon {
-    width: 96px;
-    height: 96px;
-    border-radius: 50%;
-    background: white;
-    margin: 24px auto 18px;
-    display: grid;
-    place-items: center;
-    color: #171017;
-    font-size: 65px;
-}
-
-.sorting-empty-text {
-    text-align: center;
-    color: #8b5f7d;
-    font-size: 25px;
-    margin: 0;
+    filtersApplied = false;
+    renderSorting();
 }
